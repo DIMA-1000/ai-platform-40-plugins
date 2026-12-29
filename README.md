@@ -35,4 +35,7 @@ spreadsheets and databases, alerts, team access, multi-client management.
 
 ---
 
-Source code is private. All product names belong to their owners.
+This repository contains general information only. The source code and
+technical details are a trade secret and will not be published.
+
+All product names belong to their owners.
