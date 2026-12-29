@@ -1,4 +1,4 @@
-# AI Plugin Hub
+# AI Platform: 40+ Plugins for AI (in development)
 
 Plugins that connect AI assistants with marketing and business data.
 Built for ChatGPT and Claude.
