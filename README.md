@@ -1,1 +1,38 @@
-# ai-plugin-hub
+# AI Plugin Hub
+
+Plugins that connect AI assistants with marketing and business data.
+Built for ChatGPT and Claude.
+
+Status: in active development.
+
+## Who it is for
+
+Large companies, growing businesses, marketing agencies, small shops,
+creators and bloggers.
+
+## Roadmap
+
+- 40+ plugins
+- 300+ data sources
+
+## Platforms we are working on
+
+TikTok · Instagram · YouTube · Facebook · Threads · LinkedIn · Pinterest · X ·
+Telegram · WhatsApp · LINE · KakaoTalk · Google Ads · Google Analytics ·
+Search Console · Shopify
+
+## Planned features
+
+Publishing to many networks, scheduling, content calendar, photo and video
+posts, stories, reels, carousels, captions, hashtags, best time to post,
+comment management, replies, direct messages, chatbots, broadcasts, coupons,
+analytics, daily briefs, weekly and monthly reports, dashboards, goal tracking,
+audience insights, trend research, competitor and price monitoring, ad
+performance, ad budget control, sales and revenue tracking, online store data,
+product management, customer and lead management, review replies, local
+business profiles, SEO and search reports, website traffic, data export to
+spreadsheets and databases, alerts, team access, multi-client management.
+
+---
+
+Source code is private. All product names belong to their owners.
