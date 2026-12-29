@@ -37,5 +37,6 @@ spreadsheets and databases, alerts, team access, multi-client management.
 
 This repository contains general information only. The source code and
 technical details are a trade secret and will not be published.
+No further files or publications will be added here.
 
 All product names belong to their owners.
