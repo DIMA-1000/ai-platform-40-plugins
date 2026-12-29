@@ -15,6 +15,8 @@ creators and bloggers.
 - 40+ plugins
 - 300+ data sources
 
+As the load grows, the resources in use scale with it.
+
 ## Platforms we are working on
 
 TikTok · Instagram · YouTube · Facebook · Threads · LinkedIn · Pinterest · X ·
